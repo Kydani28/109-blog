@@ -45,11 +45,13 @@ else:
 
 
 """
+Example 1:
 if user_guess == secret_word or user_guess == "PYTHON":
     print("You got it")
 else:
     print("Try again")
 
+Example 2:
 if user_guess == secret_word or user_guess == secret_word.upper():
     print("You got it")
 else:
